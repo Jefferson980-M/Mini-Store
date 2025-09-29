@@ -1,7 +1,7 @@
 package org.example.controller;
 
 import org.example.entity.Product;
-import org.example.model.InventarioImpl; // Usamos tu nueva clase de servicio
+import org.example.model.InventarioImpl;
 
 import javax.swing.JOptionPane;
 import java.util.List;
